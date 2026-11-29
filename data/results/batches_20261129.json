@@ -1,0 +1,191 @@
+[
+  {
+    "sector": "Auto",
+    "week_context": "expiry_week",
+    "market_condition": "sideways",
+    "tickers": [
+      {
+        "ticker": "HYUNDAI.NS",
+        "company": "Hyundai Motor India Ltd.",
+        "sector": "Consumer Cyclical",
+        "trend_shift": "none",
+        "trend_strength": "moderate",
+        "confluence_score": 3,
+        "rsi": 43.41,
+        "volume_ratio": 2.16,
+        "circuit_risk": false,
+        "buy_zone": [
+          1921.65,
+          2016.35
+        ],
+        "sell_zone": [
+          2167.27,
+          2218.1
+        ],
+        "stop_loss": 1883.22,
+        "risk_reward": 2.61,
+        "signal": "buy"
+      }
+    ]
+  },
+  {
+    "sector": "Energy",
+    "week_context": "expiry_week",
+    "market_condition": "sideways",
+    "tickers": [
+      {
+        "ticker": "CHENNPETRO.NS",
+        "company": "Chennai Petroleum Corporation Ltd.",
+        "sector": "Energy",
+        "trend_shift": "none",
+        "trend_strength": "weak",
+        "confluence_score": 2,
+        "rsi": 39.14,
+        "volume_ratio": 0.53,
+        "circuit_risk": false,
+        "buy_zone": [
+          1329.66,
+          1400.85
+        ],
+        "sell_zone": [
+          1512.66,
+          1517.83
+        ],
+        "stop_loss": 1303.07,
+        "risk_reward": 2.41,
+        "signal": "watch"
+      },
+      {
+        "ticker": "MRPL.NS",
+        "company": "Mangalore Refinery & Petrochemicals Ltd.",
+        "sector": "Energy",
+        "trend_shift": "none",
+        "trend_strength": "weak",
+        "confluence_score": 2,
+        "rsi": 41.75,
+        "volume_ratio": 0.45,
+        "circuit_risk": false,
+        "buy_zone": [
+          164.94,
+          170.99
+        ],
+        "sell_zone": [
+          180.06,
+          182.81
+        ],
+        "stop_loss": 161.64,
+        "risk_reward": 2.13,
+        "signal": "watch"
+      }
+    ]
+  },
+  {
+    "sector": "IT",
+    "week_context": "expiry_week",
+    "market_condition": "sideways",
+    "tickers": [
+      {
+        "ticker": "BSOFT.NS",
+        "company": "Birlasoft Ltd.",
+        "sector": "Technology",
+        "trend_shift": "none",
+        "trend_strength": "weak",
+        "confluence_score": 2,
+        "rsi": 44.51,
+        "volume_ratio": 0.13,
+        "circuit_risk": false,
+        "buy_zone": [
+          289.05,
+          299.87
+        ],
+        "sell_zone": [
+          334.35,
+          335.99
+        ],
+        "stop_loss": 283.27,
+        "risk_reward": 3.64,
+        "signal": "watch"
+      }
+    ]
+  },
+  {
+    "sector": "Infra",
+    "week_context": "expiry_week",
+    "market_condition": "sideways",
+    "tickers": [
+      {
+        "ticker": "HBLENGINE.NS",
+        "company": "HBL Engineering Ltd.",
+        "sector": "Industrials",
+        "trend_shift": "none",
+        "trend_strength": "weak",
+        "confluence_score": 2,
+        "rsi": 43.41,
+        "volume_ratio": 0.41,
+        "circuit_risk": false,
+        "buy_zone": [
+          739.54,
+          767.29
+        ],
+        "sell_zone": [
+          825.8,
+          826.95
+        ],
+        "stop_loss": 724.75,
+        "risk_reward": 2.55,
+        "signal": "watch"
+      },
+      {
+        "ticker": "HAL.NS",
+        "company": "Hindustan Aeronautics Ltd.",
+        "sector": "Industrials",
+        "trend_shift": "continuation",
+        "trend_strength": "strong",
+        "confluence_score": 2,
+        "rsi": 61.94,
+        "volume_ratio": 2.67,
+        "circuit_risk": false,
+        "buy_zone": [
+          4654.08,
+          4751.85
+        ],
+        "sell_zone": [
+          5017.92,
+          5115.93
+        ],
+        "stop_loss": 4561.0,
+        "risk_reward": 2.56,
+        "signal": "watch"
+      }
+    ]
+  },
+  {
+    "sector": "Media",
+    "week_context": "expiry_week",
+    "market_condition": "sideways",
+    "tickers": [
+      {
+        "ticker": "INDUSTOWER.NS",
+        "company": "Indus Towers Ltd.",
+        "sector": "Communication Services",
+        "trend_shift": "none",
+        "trend_strength": "weak",
+        "confluence_score": 2,
+        "rsi": 43.92,
+        "volume_ratio": 0.7,
+        "circuit_risk": false,
+        "buy_zone": [
+          374.22,
+          377.94
+        ],
+        "sell_zone": [
+          397.39,
+          398.41
+        ],
+        "stop_loss": 366.74,
+        "risk_reward": 2.34,
+        "signal": "watch"
+      }
+    ]
+  }
+]

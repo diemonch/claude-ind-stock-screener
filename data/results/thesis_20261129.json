@@ -1,0 +1,25 @@
+[
+  {
+    "ticker": "HAL.NS",
+    "company": "Hindustan Aeronautics Limited",
+    "sector": "Defence & Aerospace",
+    "trend": "Structural uptrend supported by record defence capex and indigenisation push; stock consolidating near all-time highs after strong Q3 FY25 results",
+    "buy_zone": [
+      4050,
+      4250
+    ],
+    "sell_zone": [
+      4900,
+      5100
+    ],
+    "stop_loss": 3880,
+    "risk_reward": 3.1,
+    "signal": "BUY",
+    "confluence": "3/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "accumulate",
+    "thesis": "HAL is the crown jewel of India's defence indigenisation programme with an order book exceeding \u20b994,000 Cr, providing multi-year revenue visibility. Union Budget FY26 sustained defence capital outlay above \u20b91.7 lakh Cr, and HAL's LCA Tejas Mk1A deliveries plus helicopter orders underpin double-digit revenue growth through FY27. FII accumulation in defence PSUs and upcoming Q4 FY25 results (expected strong margin expansion) are near-term re-rating catalysts.",
+    "risk": "Execution delays in Tejas Mk1A engine supply from GE Aerospace or slippage in government payment cycles could compress near-term cash flows and disappoint quarterly numbers. Any broader PSU de-rating or profit-booking in defence ahead of results season could trigger a 10\u201312% corrective pullback.",
+    "circuit_flag": false
+  }
+]
