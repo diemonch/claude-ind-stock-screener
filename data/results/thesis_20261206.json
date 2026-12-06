@@ -1,0 +1,462 @@
+[
+  {
+    "ticker": "BSOFT.NS",
+    "company": "Birlasoft Ltd.",
+    "sector": "Technology",
+    "trend": "Weak trend with early EMA crossover signal near 52-week lows; oversold RSI suggests potential mean reversion",
+    "buy_zone": [
+      278.64,
+      294.8
+    ],
+    "sell_zone": [
+      330.76,
+      347.3
+    ],
+    "stop_loss": 273.07,
+    "risk_reward": 3.83,
+    "signal": "WATCH",
+    "confluence": "2/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "swing",
+    "thesis": "Birlasoft trades at a compelling fwd PE of 11.7x \u2014 a steep discount to mid-cap IT peers \u2014 while RSI at 38.5 signals oversold conditions near the 52-week low of \u20b9263. Volume ratio of 1.37x on the EMA crossover suggests early accumulation interest. A recovery in BFSI/manufacturing IT spend could act as a re-rating catalyst into Q2 results.",
+    "risk": "Revenue growth of 6.6% is sluggish relative to peers, and any miss on deal wins or margin guidance could extend the downtrend toward the 52-week low. Weak trend strength means the crossover could be a false signal without broader IT sector tailwinds.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "CUB.NS",
+    "company": "City Union Bank Ltd.",
+    "sector": "Financial Services",
+    "trend": "Moderate uptrend with EMA crossover backed by strong 2.66x volume confirmation; RSI near oversold zone supports entry",
+    "buy_zone": [
+      213.74,
+      222.56
+    ],
+    "sell_zone": [
+      239.5,
+      246.52
+    ],
+    "stop_loss": 209.47,
+    "risk_reward": 2.86,
+    "signal": "WATCH",
+    "confluence": "2/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "swing",
+    "thesis": "City Union Bank offers an attractive setup with 27% revenue growth, a net margin of 37.8%, and fwd PE of only 10.7x \u2014 well below private bank peers. The 2.66x volume spike on EMA crossover is a strong institutional accumulation signal near a technically clean support zone. With the stock sitting well below its 52-week high of \u20b9254, the risk-reward skews favorably for a re-test of that level.",
+    "risk": "CUB's concentrated South India exposure and limited scale make it sensitive to regional credit stress or NPA surprises in the SME segment. Any RBI commentary on small bank provisioning norms could weigh on sentiment.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "HCLTECH.NS",
+    "company": "HCL Technologies Ltd.",
+    "sector": "Technology",
+    "trend": "Strong bullish continuation with triple indicator confluence \u2014 EMA crossover, MACD histogram flip, and volume confirmation",
+    "buy_zone": [
+      1319.88,
+      1360.35
+    ],
+    "sell_zone": [
+      1446.8,
+      1471.25
+    ],
+    "stop_loss": 1293.48,
+    "risk_reward": 2.55,
+    "signal": "WATCH",
+    "confluence": "3/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "swing",
+    "thesis": "HCL Tech is the strongest setup in this cohort with a full triple-indicator confluence and a near-zero beta (-0.05), offering defensive swing characteristics in volatile markets. ROE of 24.65% and consistent services + products revenue mix justify the 18x fwd PE, while the MACD histogram flip confirms nascent buying momentum. The stock is rebounding from its mid-cycle low near \u20b91,010 with volume support, targeting the \u20b91,446\u20131,471 supply zone.",
+    "risk": "Revenue growth of only 2.2% YoY flags near-term demand softness, and any USD/INR appreciation or US tech spending cuts could delay recovery. A failure to hold the \u20b91,293 stop risks a retest of lower supports.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "LTFOODS.NS",
+    "company": "LT Foods Ltd.",
+    "sector": "Consumer Defensive",
+    "trend": "Weak trend with lone EMA crossover; extremely low volume ratio of 0.08x signals lack of conviction in the move",
+    "buy_zone": [
+      400.08,
+      409.81
+    ],
+    "sell_zone": [
+      433.1,
+      437.49
+    ],
+    "stop_loss": 392.08,
+    "risk_reward": 2.36,
+    "signal": "WATCH",
+    "confluence": "2/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "accumulate",
+    "thesis": "LT Foods delivers 17.3% revenue growth at a reasonable 13.3x fwd PE, supported by premiumisation in basmati rice exports and domestic branded play (Daawat). The consumer defensive classification provides earnings resilience even in a risk-off environment. However, entry should be strictly conditional on volume picking up above 0.5x average to validate the EMA signal.",
+    "risk": "Volume ratio of 0.08x is a red flag \u2014 this crossover lacks institutional participation and could easily reverse. Thin net margins of 5.4% leave earnings highly sensitive to paddy procurement costs and INR/USD fluctuations on export realizations.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "MPHASIS.NS",
+    "company": "MphasiS Ltd.",
+    "sector": "Technology",
+    "trend": "Weak trend with EMA crossover but sub-1x volume ratio; stock consolidating mid-range between 52-week extremes",
+    "buy_zone": [
+      2340.2,
+      2369.4
+    ],
+    "sell_zone": [
+      2526.15,
+      2542.61
+    ],
+    "stop_loss": 2293.4,
+    "risk_reward": 2.92,
+    "signal": "WATCH",
+    "confluence": "2/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "swing",
+    "thesis": "Mphasis offers a superior growth profile among mid-cap IT with 17.4% revenue growth and an ROE of 19.6%, reflecting its DXC-channel recovery and direct enterprise wins in BFSI technology. At 18.4x fwd PE versus historical premium multiples of 28\u201332x, the stock has significant re-rating room as US financial services clients resume discretionary spending. The EMA crossover near the \u20b92,340 demand zone sets up a measured move to the \u20b92,526 target.",
+    "risk": "DXC Technologies' revenue concentration (~20%+ of revenues) remains a key overhang; any contract renegotiation or volume slowdown would pressure estimates materially. Volume below 1x average indicates the current crossover lacks broader market confirmation.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "BAJAJFINSV.NS",
+    "company": "Bajaj Finserv Ltd.",
+    "sector": "Financial Services",
+    "trend": "Weak trend with single EMA crossover and below-average volume; signal rated avoid due to low confluence",
+    "buy_zone": [
+      1790.78,
+      1816.52
+    ],
+    "sell_zone": [
+      1898.95,
+      1924.89
+    ],
+    "stop_loss": 1754.96,
+    "risk_reward": 2.22,
+    "signal": "AVOID",
+    "confluence": "1/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "watchlist",
+    "thesis": "Bajaj Finserv's diversified financial conglomerate model (insurance + lending + AMC) supports 17.2% revenue growth and justifies a holding company premium, but current technicals are uninspiring with only a lone EMA crossover and 0.7x volume. The stock remains well below its 52-week high of \u20b92,118, indicating significant overhead supply. Wait for RSI to build above 50 and volume to confirm before initiating.",
+    "risk": "Confluence score of 1/4 is the weakest in this list; risk-reward of 2.22x is marginal for the weak setup quality. Net margin of 6.5% (consolidated holding company level) masks subsidiary performance divergence, particularly in general insurance loss ratios.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "BHARTIARTL.NS",
+    "company": "Bharti Airtel Ltd.",
+    "sector": "Communication Services",
+    "trend": "Weak trend near 52-week highs with low volume; EMA crossover only, RSI neutral \u2014 limited technical upside room",
+    "buy_zone": [
+      2031.87,
+      2054.15
+    ],
+    "sell_zone": [
+      2160.75,
+      2177.1
+    ],
+    "stop_loss": 1991.23,
+    "risk_reward": 2.43,
+    "signal": "AVOID",
+    "confluence": "1/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "watchlist",
+    "thesis": "Bharti Airtel's fundamental story \u2014 ARPU expansion, 5G monetisation, and 16.7% revenue growth \u2014 remains intact, and ROE of 21.4% reflects improving capital efficiency post-deleveraging. However, the stock is trading just 0.3% below its 52-week high of \u20b92,172, leaving almost no technical headroom to the sell zone, and 0.48x volume signals weak momentum. This is a fundamentals-first accumulate story, not a swing trade.",
+    "risk": "At fwd PE of 24.8x, the stock is priced for execution perfection; any tariff hike delay or 5G capex overrun could trigger a de-rating. The near-zero beta (-0.04) limits upside capture in a risk-on rally.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "CHOLAFIN.NS",
+    "company": "Cholamandalam Investment and Finance Company Ltd.",
+    "sector": "Financial Services",
+    "trend": "Weak trend with EMA crossover and modest volume above average; strong fundamentals argue for accumulate over swing",
+    "buy_zone": [
+      1733.92,
+      1761.65
+    ],
+    "sell_zone": [
+      1877.57,
+      1971.45
+    ],
+    "stop_loss": 1699.24,
+    "risk_reward": 3.64,
+    "signal": "AVOID",
+    "confluence": "1/4",
+    "horizon": "swing_6_8_weeks",
+    "account_tag": "accumulate",
+    "thesis": "Cholamandalam Finance is one of India's highest-quality vehicle and home equity NBFCs, delivering 32% revenue growth, 41% net margins, and 20.6% ROE \u2014 exceptional metrics for the sector at 17.8x fwd PE. The wide sell zone (\u20b91,877\u20131,971) versus a 52-week high of \u20b91,952 suggests the stock can reclaim highs if credit costs remain benign. Accumulate in tranches within the buy zone for a medium-term re-rating thesis.",
+    "risk": "Signal is 'avoid' on technical grounds with only 1/4 confluence; the EMA crossover alone is insufficient for a pure swing entry in a weak trend. Any RBI tightening of NBFC co-lending norms or rising vehicle loan delinquencies in Tier-3 geographies could stall the re-rating.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "DABUR.NS",
+    "company": "Dabur India Ltd.",
+    "sector": "Consumer Defensive",
+    "trend": "Moderate continuation after EMA crossover, trading near 52-week lows with low volume support",
+    "buy_zone": [
+      362.76,
+      378.69
+    ],
+    "sell_zone": [
+      415.75,
+      428.86
+    ],
+    "stop_loss": 355.5,
+    "risk_reward": 3.39,
+    "signal": "AVOID",
+    "confluence": "1/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "watchlist",
+    "thesis": "Dabur trades ~32% below its 52-week high of \u20b9522, offering mean-reversion potential as rural consumption recovers and international business stabilises. EMA crossover and MACD histogram flip suggest early momentum build, with defensive beta of 0.40 limiting downside in volatile markets. However, volume ratio of 0.5 signals weak institutional participation, warranting patience before entry.",
+    "risk": "Volume remains anaemic at half average, indicating lack of conviction \u2014 a false breakout risk is elevated. Fwd P/E of 30.9x leaves little margin of safety if Q2 rural volume data disappoints.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "EICHERMOT.NS",
+    "company": "Eicher Motors Ltd.",
+    "sector": "Consumer Cyclical",
+    "trend": "Moderate uptrend continuation near upper half of 52-week range, volume confirmation absent",
+    "buy_zone": [
+      7410.75,
+      7536.62
+    ],
+    "sell_zone": [
+      8174.12,
+      8419.75
+    ],
+    "stop_loss": 7262.53,
+    "risk_reward": 3.9,
+    "signal": "AVOID",
+    "confluence": "1/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "watchlist",
+    "thesis": "Eicher Motors exhibits best-in-class fundamentals with 24.89% ROE, 22.88% net margins, and 20.3% revenue growth \u2014 rare quality in the auto space. Royal Enfield's premiumisation strategy and new model launches (Guerrilla 450) support earnings visibility into FY26. Sell zone of \u20b98,174\u20138,419 aligns with the prior 52-week high, offering a clean technical target.",
+    "risk": "Volume ratio of 0.48 confirms weak buying interest at current levels, increasing risk of a failed breakout attempt. At fwd P/E of 29.4x, any macro slowdown in discretionary spending or competitive pressure from Bajaj/Hero in mid-segment could compress multiples sharply.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "GODREJCP.NS",
+    "company": "Godrej Consumer Products Ltd.",
+    "sector": "Consumer Defensive",
+    "trend": "Moderate continuation trend from deep 52-week low base, RSI mid-range with improving MACD",
+    "buy_zone": [
+      840.47,
+      864.85
+    ],
+    "sell_zone": [
+      935.79,
+      970.39
+    ],
+    "stop_loss": 823.66,
+    "risk_reward": 3.46,
+    "signal": "AVOID",
+    "confluence": "1/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "watchlist",
+    "thesis": "GCPL is recovering from a 38% peak-to-trough decline and trades at a significant discount to its \u20b91,247 high, with 15.4% revenue growth and improving Africa/Indonesia business as tailwinds. EMA crossover with MACD histogram flip suggests the corrective phase is abating, and low beta of 0.31 offers relative stability. Volume ratio of 0.83 is approaching confirmation levels, making it a stock to monitor for a volume-backed entry.",
+    "risk": "Premium fwd P/E of 35.5x is demanding for a business with 11.96% net margins, leaving it vulnerable to any earnings miss or margin pressure from palm oil/crude derivatives. Weak institutional volume confirmation keeps this on watchlist until volume ratio exceeds 1.2x.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "INDIANB.NS",
+    "company": "Indian Bank",
+    "sector": "Financial Services",
+    "trend": "Weak trend with no directional shift, range-bound near 52-week highs with single EMA signal",
+    "buy_zone": [
+      896.71,
+      914.81
+    ],
+    "sell_zone": [
+      954.39,
+      963.21
+    ],
+    "stop_loss": 878.78,
+    "risk_reward": 1.97,
+    "signal": "AVOID",
+    "confluence": "1/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "watchlist",
+    "thesis": "Indian Bank offers compelling value at fwd P/E of 7.96x with a 16.14% ROE and exceptional 36.38% net margins, reflecting PSU bank re-rating potential as credit costs normalise. The stock is within 10% of its 52-week high of \u20b9980, suggesting relative sector strength. However, with only a single EMA signal and no trend confirmation, the technical setup is insufficient for a swing entry at current levels.",
+    "risk": "Risk/reward of 1.97x is below the minimum threshold for a swing trade, with limited upside to the sell zone of \u20b9954\u2013963 against meaningful downside to stop at \u20b9878. PSU bank asset quality remains sensitive to agri and MSME slippages, which could derail the earnings trajectory.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "INFY.NS",
+    "company": "Infosys Ltd.",
+    "sector": "Technology",
+    "trend": "Moderate continuation trend from deep correction, trading 32% below 52-week high with near-neutral beta",
+    "buy_zone": [
+      1089.62,
+      1124.58
+    ],
+    "sell_zone": [
+      1179.48,
+      1203.61
+    ],
+    "stop_loss": 1067.83,
+    "risk_reward": 2.15,
+    "signal": "AVOID",
+    "confluence": "1/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "watchlist",
+    "thesis": "Infosys trades at a historically attractive fwd P/E of 14.7x with 29.95% ROE and 16.22% net margins, supported by large-deal wins and AI-driven deal pipeline expansion in BFSI and manufacturing verticals. The EMA crossover and MACD flip on the daily chart indicate stabilisation post the sharp correction from \u20b91,653 highs. Near-zero beta (0.02) makes it a low-correlation accumulation candidate during broader market volatility.",
+    "risk": "Revenue growth of just 1.4% highlights the tepid demand environment, and any further USD guidance cut in Q2 results could negate the technical setup. Volume ratio of 0.95 is borderline \u2014 institutional re-rating requires consistent FII buying which remains event-dependent on US macro.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "J&KBANK.NS",
+    "company": "Jammu & Kashmir Bank Ltd.",
+    "sector": "Financial Services",
+    "trend": "Moderate continuation from 52-week low base, mid-range RSI with MACD confirmation but thin volumes",
+    "buy_zone": [
+      120.93,
+      135.46
+    ],
+    "sell_zone": [
+      154.48,
+      167.47
+    ],
+    "stop_loss": 118.51,
+    "risk_reward": 3.39,
+    "signal": "AVOID",
+    "confluence": "1/4",
+    "horizon": "swing_6_8_weeks",
+    "account_tag": "watchlist",
+    "thesis": "J&K Bank trades near the lower half of its 52-week range (\u20b997\u2013\u20b9201) at a deeply discounted fwd P/E of 6.1x with 34.32% net margins and improving ROE of 14.54%, reflecting ongoing PSU bank re-rating. EMA crossover and MACD histogram flip signal early momentum recovery, with the sell zone at \u20b9154\u2013167 representing a realistic 25\u201330% upside aligned to prior consolidation zones. J&K's focus on retail and SME lending in a high-growth UT provides differentiated credit growth.",
+    "risk": "Volume ratio of 0.58 reflects poor liquidity and low institutional interest, making it susceptible to sharp reversals on negative news flows. Geopolitical sensitivity around Jammu & Kashmir remains a structural overhang that can trigger sudden FII/DII exits regardless of fundamentals.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "KALYANKJIL.NS",
+    "company": "Kalyan Jewellers India Ltd.",
+    "sector": "Consumer Cyclical",
+    "trend": "Moderate continuation trend from strong base, near 52-week highs with negative beta providing uncorrelated returns",
+    "buy_zone": [
+      579.09,
+      623.0
+    ],
+    "sell_zone": [
+      713.14,
+      741.47
+    ],
+    "stop_loss": 567.51,
+    "risk_reward": 3.76,
+    "signal": "AVOID",
+    "confluence": "1/4",
+    "horizon": "swing_6_8_weeks",
+    "account_tag": "watchlist",
+    "thesis": "Kalyan Jewellers has delivered 31.4% revenue growth underpinned by aggressive franchise (FOCO) expansion into Tier 2/3 markets, with ROE of 26.74% showcasing capital-efficient scaling. The stock's negative beta (-0.22) makes it a natural hedge in market downturns, while the sell zone at \u20b9713\u2013741 is just below the 52-week high of \u20b9729, suggesting a retest of highs is the primary target. EMA crossover with MACD confirmation supports near-term momentum continuation.",
+    "risk": "Volume ratio of just 0.35 is the weakest in this list \u2014 extremely thin buying volume raises false breakout risk as the stock approaches resistance near all-time highs. Fwd P/E of 33.4x on a 3.86% net margin business is structurally vulnerable to gold price correction or any consumer spending slowdown.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "LICHSGFIN.NS",
+    "company": "LIC Housing Finance Ltd.",
+    "sector": "Financial Services",
+    "trend": "Moderate trend without directional shift, strong volume confirmation near upper range with RSI elevated at 61",
+    "buy_zone": [
+      538.58,
+      569.88
+    ],
+    "sell_zone": [
+      620.47,
+      642.17
+    ],
+    "stop_loss": 527.81,
+    "risk_reward": 2.92,
+    "signal": "AVOID",
+    "confluence": "1/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "watchlist",
+    "thesis": "LICHSGFIN is the standout in terms of volume confirmation (2.29x average), signalling genuine institutional accumulation as the stock recovers from a \u20b9449 low toward its \u20b9625 52-week high. At a fwd P/E of just 5.42x and 65.83% net margin (interest spread business), it represents one of the most undervalued housing finance plays amid India's affordable housing tailwind. Rate cut expectations in H2 FY26 could act as a re-rating catalyst by compressing cost of funds.",
+    "risk": "The stock approaches its 52-week high of \u20b9625.8 exactly at the sell zone upper bound, creating significant technical resistance that may cap near-term upside. Asset quality pressure from the affordable housing segment and any RBI policy reversal on liquidity could disproportionately impact LICHSGFIN's NIM and stock price.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "LODHA.NS",
+    "company": "Lodha Developers Ltd.",
+    "sector": "Real Estate",
+    "trend": "Moderate uptrend continuation with EMA crossover and MACD histogram flip supporting bullish momentum",
+    "buy_zone": [
+      1154.47,
+      1173.45
+    ],
+    "sell_zone": [
+      1272.93,
+      1287.41
+    ],
+    "stop_loss": 1131.38,
+    "risk_reward": 3.57,
+    "signal": "AVOID",
+    "confluence": "1/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "watchlist",
+    "thesis": "Lodha trades near mid-range of its 52-week band (648\u20131340) with healthy fundamentals \u2014 18.6% ROE, 23% net margins, and 17.6% revenue growth underpinned by strong Mumbai luxury and affordable housing demand. EMA crossover and MACD flip suggest near-term momentum, but low confluence score of 1/4 and near-average volume (ratio 1.02) limit conviction for aggressive entry. Wait for a re-test of the lower buy zone with volume expansion before initiating.",
+    "risk": "Confluence score of 1 signals weak technical confirmation; a broader market correction or RBI rate-hold stance could pressure real estate sentiment and break the 1131 stop. Revenue growth deceleration risk exists if Mumbai micro-market inventory builds faster than absorption.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "NTPC.NS",
+    "company": "NTPC Ltd.",
+    "sector": "Utilities",
+    "trend": "Weak continuation trend with EMA crossover but tepid volume and RSI near neutral at 51",
+    "buy_zone": [
+      312.94,
+      316.93
+    ],
+    "sell_zone": [
+      328.11,
+      332.5
+    ],
+    "stop_loss": 306.68,
+    "risk_reward": 1.86,
+    "signal": "AVOID",
+    "confluence": "1/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "watchlist",
+    "thesis": "NTPC offers a defensive utility profile with 21.2% revenue growth driven by capacity additions in thermal and renewables, trading at an undemanding 11.4x forward PE with 14.5% ROE. However, the stock is 20%+ off its 52-week high of 406 and volume ratio of 0.99 indicates no institutional accumulation conviction at current levels. Risk-reward of 1.86 is below the 2x threshold warranting a swing entry, making this better suited as an accumulate-on-dip candidate.",
+    "risk": "Sub-2 risk-reward and low confluence make this a low-priority swing; regulatory tariff revision delays or coal supply disruptions could suppress near-term earnings. FII repositioning away from PSU utilities post-election cycle poses an overhang risk.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "OBEROIRLTY.NS",
+    "company": "Oberoi Realty Ltd.",
+    "sector": "Real Estate",
+    "trend": "Moderate uptrend continuation near 52-week highs with RSI at 63 and above-average volume supporting momentum",
+    "buy_zone": [
+      1692.7,
+      1751.92
+    ],
+    "sell_zone": [
+      1937.25,
+      1999.67
+    ],
+    "stop_loss": 1658.85,
+    "risk_reward": 3.88,
+    "signal": "AVOID",
+    "confluence": "1/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "watchlist",
+    "thesis": "Oberoi Realty's exceptional 42.3% net margin reflects its premium Mumbai luxury positioning, and a volume ratio of 1.28 suggests selective institutional interest as the stock approaches its 52-week high of 2002. The 3.88 risk-reward is attractive and the sell zone aligns closely with all-time high resistance, presenting a credible technical target. However, negative revenue growth of -6.1% YoY flags project completion lumpiness and near-term booking recognition risk that limits fundamental conviction.",
+    "risk": "Revenue contraction of 6.1% signals a soft launch pipeline or project delivery gap, which could disappoint in the upcoming results season and trigger a de-rating. Proximity to 52-week highs at the sell zone means upside capture depends on sustained luxury housing demand without a broad market pullback.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "PNBHOUSING.NS",
+    "company": "PNB Housing Finance Ltd.",
+    "sector": "Financial Services",
+    "trend": "Sideways-to-mild uptrend with strong volume confirmation (2.26x) on EMA crossover but no structural trend shift yet",
+    "buy_zone": [
+      1089.59,
+      1113.1
+    ],
+    "sell_zone": [
+      1191.52,
+      1202.77
+    ],
+    "stop_loss": 1067.8,
+    "risk_reward": 2.86,
+    "signal": "AVOID",
+    "confluence": "1/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "watchlist",
+    "thesis": "PNB Housing Finance is showing the most compelling near-term technical signal among this set \u2014 a 2.26x volume spike on EMA crossover near the lower end of a 723\u20131226 annual range suggests potential accumulation ahead of a re-rating catalyst. At 11x forward PE with 60.99% net margins and improving retail loan mix, the valuation case is credible for a medium-term re-rate. However, the absence of a trend shift and low confluence score of 1/4 demand patience; entry is best confirmed by a weekly close above 1113 on sustained volume.",
+    "risk": "NBFC sector faces margin compression risk if cost of funds rises faster than lending rate pass-through; PNB group overhang and credit quality in the affordable housing segment could weigh on sentiment. No trend shift confirmation means this could range-trade between 1067 and 1113 for several weeks before a directional move.",
+    "circuit_flag": false
+  }
+]

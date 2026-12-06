@@ -1,0 +1,133 @@
+[
+  {
+    "sector": "BFSI",
+    "week_context": "normal",
+    "market_condition": "sideways",
+    "tickers": [
+      {
+        "ticker": "CUB.NS",
+        "company": "City Union Bank Ltd.",
+        "sector": "Financial Services",
+        "trend_shift": "none",
+        "trend_strength": "moderate",
+        "confluence_score": 2,
+        "rsi": 38.24,
+        "volume_ratio": 2.66,
+        "circuit_risk": false,
+        "buy_zone": [
+          213.74,
+          222.56
+        ],
+        "sell_zone": [
+          239.5,
+          246.52
+        ],
+        "stop_loss": 209.47,
+        "risk_reward": 2.86,
+        "signal": "watch"
+      }
+    ]
+  },
+  {
+    "sector": "FMCG",
+    "week_context": "normal",
+    "market_condition": "sideways",
+    "tickers": [
+      {
+        "ticker": "LTFOODS.NS",
+        "company": "LT Foods Ltd.",
+        "sector": "Consumer Defensive",
+        "trend_shift": "none",
+        "trend_strength": "weak",
+        "confluence_score": 2,
+        "rsi": 43.46,
+        "volume_ratio": 0.08,
+        "circuit_risk": false,
+        "buy_zone": [
+          400.08,
+          409.81
+        ],
+        "sell_zone": [
+          433.1,
+          437.49
+        ],
+        "stop_loss": 392.08,
+        "risk_reward": 2.36,
+        "signal": "watch"
+      }
+    ]
+  },
+  {
+    "sector": "IT",
+    "week_context": "normal",
+    "market_condition": "sideways",
+    "tickers": [
+      {
+        "ticker": "BSOFT.NS",
+        "company": "Birlasoft Ltd.",
+        "sector": "Technology",
+        "trend_shift": "none",
+        "trend_strength": "weak",
+        "confluence_score": 2,
+        "rsi": 38.52,
+        "volume_ratio": 1.37,
+        "circuit_risk": false,
+        "buy_zone": [
+          278.64,
+          294.8
+        ],
+        "sell_zone": [
+          330.76,
+          347.3
+        ],
+        "stop_loss": 273.07,
+        "risk_reward": 3.83,
+        "signal": "watch"
+      },
+      {
+        "ticker": "HCLTECH.NS",
+        "company": "HCL Technologies Ltd.",
+        "sector": "Technology",
+        "trend_shift": "continuation",
+        "trend_strength": "strong",
+        "confluence_score": 2,
+        "rsi": 57.99,
+        "volume_ratio": 1.54,
+        "circuit_risk": false,
+        "buy_zone": [
+          1319.88,
+          1360.35
+        ],
+        "sell_zone": [
+          1446.8,
+          1471.25
+        ],
+        "stop_loss": 1293.48,
+        "risk_reward": 2.55,
+        "signal": "watch"
+      },
+      {
+        "ticker": "MPHASIS.NS",
+        "company": "MphasiS Ltd.",
+        "sector": "Technology",
+        "trend_shift": "none",
+        "trend_strength": "weak",
+        "confluence_score": 2,
+        "rsi": 42.77,
+        "volume_ratio": 0.91,
+        "circuit_risk": false,
+        "buy_zone": [
+          2340.2,
+          2369.4
+        ],
+        "sell_zone": [
+          2526.15,
+          2542.61
+        ],
+        "stop_loss": 2293.4,
+        "risk_reward": 2.92,
+        "signal": "watch"
+      }
+    ]
+  }
+]
