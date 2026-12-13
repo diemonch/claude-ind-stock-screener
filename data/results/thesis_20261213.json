@@ -1,0 +1,25 @@
+[
+  {
+    "ticker": "FEDERALBNK.NS",
+    "company": "Federal Bank",
+    "sector": "Private Sector Banking",
+    "trend": "Mid-cap private bank consolidating above long-term support with improving asset quality and credit growth momentum",
+    "buy_zone": [
+      170,
+      178
+    ],
+    "sell_zone": [
+      200,
+      210
+    ],
+    "stop_loss": 163,
+    "risk_reward": 2.9,
+    "signal": "BUY",
+    "confluence": "3/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "accumulate",
+    "thesis": "Federal Bank continues to deliver steady NII growth driven by retail and SME loan book expansion, with CASA ratios stabilising and gross NPA trajectory improving quarter-on-quarter. The bank trades at a meaningful discount to larger private peers on P/BV, offering a re-rating opportunity as profitability metrics converge toward sector medians. Any RBI rate-cycle pivot or positive Q results surprise could act as a near-term catalyst for price re-rating.",
+    "risk": "Elevated exposure to Kerala geography concentrates credit risk, and any macro slowdown or monsoon-linked stress in the SME/agri segment could spike slippages. Broader FII selling pressure in mid-cap financials during risk-off episodes may cap near-term upside despite strong fundamentals.",
+    "circuit_flag": false
+  }
+]

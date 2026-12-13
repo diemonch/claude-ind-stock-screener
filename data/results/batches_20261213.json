@@ -1,0 +1,89 @@
+[
+  {
+    "sector": "BFSI",
+    "week_context": "normal",
+    "market_condition": "sideways",
+    "tickers": [
+      {
+        "ticker": "FEDERALBNK.NS",
+        "company": "Federal Bank Ltd.",
+        "sector": "Financial Services",
+        "trend_shift": "none",
+        "trend_strength": "moderate",
+        "confluence_score": 3,
+        "rsi": 44.21,
+        "volume_ratio": 1.82,
+        "circuit_risk": false,
+        "buy_zone": [
+          344.81,
+          352.74
+        ],
+        "sell_zone": [
+          367.77,
+          374.33
+        ],
+        "stop_loss": 337.91,
+        "risk_reward": 2.05,
+        "signal": "buy"
+      }
+    ]
+  },
+  {
+    "sector": "FMCG",
+    "week_context": "normal",
+    "market_condition": "sideways",
+    "tickers": [
+      {
+        "ticker": "VBL.NS",
+        "company": "Varun Beverages Ltd.",
+        "sector": "Consumer Defensive",
+        "trend_shift": "none",
+        "trend_strength": "weak",
+        "confluence_score": 2,
+        "rsi": 44.52,
+        "volume_ratio": 0.51,
+        "circuit_risk": false,
+        "buy_zone": [
+          416.0,
+          421.62
+        ],
+        "sell_zone": [
+          439.46,
+          444.27
+        ],
+        "stop_loss": 407.68,
+        "risk_reward": 2.07,
+        "signal": "watch"
+      }
+    ]
+  },
+  {
+    "sector": "IT",
+    "week_context": "normal",
+    "market_condition": "sideways",
+    "tickers": [
+      {
+        "ticker": "INFY.NS",
+        "company": "Infosys Ltd.",
+        "sector": "Technology",
+        "trend_shift": "continuation",
+        "trend_strength": "strong",
+        "confluence_score": 2,
+        "rsi": 57.31,
+        "volume_ratio": 1.52,
+        "circuit_risk": false,
+        "buy_zone": [
+          1068.98,
+          1124.58
+        ],
+        "sell_zone": [
+          1201.02,
+          1256.9
+        ],
+        "stop_loss": 1047.6,
+        "risk_reward": 2.69,
+        "signal": "watch"
+      }
+    ]
+  }
+]
