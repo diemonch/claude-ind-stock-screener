@@ -1,0 +1,25 @@
+[
+  {
+    "ticker": "PNBHOUSING.NS",
+    "company": "PNB Housing Finance",
+    "sector": "Housing Finance / NBFC",
+    "trend": "Medium-term uptrend supported by housing credit cycle recovery and improving asset quality metrics",
+    "buy_zone": [
+      920,
+      960
+    ],
+    "sell_zone": [
+      1080,
+      1120
+    ],
+    "stop_loss": 885,
+    "risk_reward": 2.6,
+    "signal": "BUY",
+    "confluence": "3/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "accumulate",
+    "thesis": "PNB Housing Finance is a direct beneficiary of India's affordable and mid-income housing boom, with retail loan book growth accelerating and gross NPA ratios trending downward toward pre-stress levels. The company's strategic pivot away from corporate loans toward granular retail mortgages improves portfolio quality and supports re-rating potential. With RBI's accommodative stance on housing credit and strong festive-season disbursement momentum, the stock offers a compelling risk-reward at current valuations relative to peers like Can Fin Homes and Aavas.",
+    "risk": "Any renewed stress in the developer/corporate loan book or a sharper-than-expected RBI rate hike cycle could compress NIMs and trigger NPA provisions, capping upside. Regulatory tightening on NBFC-HFC capital adequacy norms or a significant FII sell-off in financials remain key tail risks.",
+    "circuit_flag": false
+  }
+]
