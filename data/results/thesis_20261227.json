@@ -1,0 +1,462 @@
+[
+  {
+    "ticker": "MAHABANK.NS",
+    "company": "Bank of Maharashtra",
+    "sector": "Financial Services",
+    "trend": "Weak consolidation near EMA support after sharp 52-week rally; awaiting volume confirmation",
+    "buy_zone": [
+      84.69,
+      91.97
+    ],
+    "sell_zone": [
+      103.5,
+      108.68
+    ],
+    "stop_loss": 83.0,
+    "risk_reward": 3.33,
+    "signal": "WATCH",
+    "confluence": "2/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "accumulate",
+    "thesis": "Bank of Maharashtra trades at a compelling 6.6x forward P/E with best-in-class PSU bank ROE of 23.3% and net margin above 52%, reflecting strong credit discipline and NIM expansion. Revenue has grown 32.7% YoY, supported by retail and MSME book growth in Maharashtra's industrialising hinterland. Current RSI near 41 and price 21% below 52-week high present a mean-reversion entry ahead of Q results season.",
+    "risk": "Low volume ratio of 0.49 signals weak near-term participation; a broader PSU bank de-rating or RBI asset quality review could compress multiples before the thesis plays out.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "BOSCHLTD.NS",
+    "company": "Bosch Ltd.",
+    "sector": "Consumer Cyclical",
+    "trend": "Strong bullish continuation with triple-indicator confluence and exceptionally high volume surge",
+    "buy_zone": [
+      2495.25,
+      2669.88
+    ],
+    "sell_zone": [
+      2932.81,
+      3136.1
+    ],
+    "stop_loss": 2445.34,
+    "risk_reward": 3.29,
+    "signal": "WATCH",
+    "confluence": "3/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "swing",
+    "thesis": "Bosch is exhibiting a textbook momentum continuation setup with EMA crossover, MACD histogram flip, and a 3.32x volume surge all aligning simultaneously \u2014 the strongest technical confluence in this watchlist. Revenue growth of 59.7% YoY reflects accelerating demand from the EV component transition and industrial automation segments in India. At just 2.6x forward P/E (likely a data anomaly reflecting a corporate restructuring or one-off; treat with caution), the risk-reward skews sharply positive if the technical breakout sustains.",
+    "risk": "Circuit risk flag is active, meaning intraday liquidity can freeze during volatile sessions \u2014 size positions conservatively. The 59.7% revenue growth figure and 2.6x forward P/E warrant fundamental verification as they may reflect restructuring distortions.",
+    "circuit_flag": true
+  },
+  {
+    "ticker": "CANBK.NS",
+    "company": "Canara Bank",
+    "sector": "Financial Services",
+    "trend": "Weak sideways drift near 52-week lows with single EMA signal and declining volume",
+    "buy_zone": [
+      121.51,
+      125.01
+    ],
+    "sell_zone": [
+      134.56,
+      134.57
+    ],
+    "stop_loss": 119.08,
+    "risk_reward": 2.7,
+    "signal": "WATCH",
+    "confluence": "2/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "accumulate",
+    "thesis": "Canara Bank trades near its 52-week low at 5.2x forward P/E, pricing in significant pessimism despite a 15.1% ROE and 46.6% net margin that reflect a meaningfully improved asset quality cycle post-NARCL transfers. The stock is 23% below its 52-week high, creating a valuation buffer that institutional buyers have historically exploited ahead of RBI policy pivots. A revenue growth recovery from the current -13% YoY dip is the key catalyst to watch in the next 1-2 quarterly results.",
+    "risk": "Revenue growth is currently negative at -13% YoY, signalling NII compression that may persist if deposit cost re-pricing lags loan book repricing. DII support is the primary buying force; any broad EM risk-off event could see FII selling accelerate the downtrend.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "CENTRALBK.NS",
+    "company": "Central Bank of India",
+    "sector": "Financial Services",
+    "trend": "Weak recovery attempt from 52-week low base with thin volume and minimal momentum",
+    "buy_zone": [
+      30.96,
+      32.21
+    ],
+    "sell_zone": [
+      34.53,
+      35.14
+    ],
+    "stop_loss": 30.34,
+    "risk_reward": 2.6,
+    "signal": "WATCH",
+    "confluence": "2/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "accumulate",
+    "thesis": "Central Bank of India is approaching a base formation near its 52-week low at \u20b928.26, with the EMA crossover signalling a nascent stabilisation after a prolonged drawdown from \u20b940.26. At 6.0x forward P/E with 11% revenue growth resuming, the government-backed bank offers low-beta (0.37) exposure to India's PSU banking re-rating cycle with limited downside at current price levels. The setup suits patient accumulate strategies rather than aggressive swing entries given weak technicals.",
+    "risk": "ROE of 12% and net margin of 28.5% are the weakest in this PSU bank cohort, reflecting structural profitability challenges that may limit the re-rating upside. Volume ratio of 0.43 confirms very low conviction buying \u2014 do not over-allocate until volume expands meaningfully.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "DABUR.NS",
+    "company": "Dabur India Ltd.",
+    "sector": "Consumer Defensive",
+    "trend": "Weak oversold bounce attempt from near 52-week lows; premium FMCG multiple compressing toward mean",
+    "buy_zone": [
+      378.38,
+      390.45
+    ],
+    "sell_zone": [
+      415.21,
+      435.97
+    ],
+    "stop_loss": 370.81,
+    "risk_reward": 3.03,
+    "signal": "WATCH",
+    "confluence": "2/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "accumulate",
+    "thesis": "Dabur has corrected 27% from its 52-week high of \u20b9522, bringing the forward P/E to ~29x \u2014 a multi-year valuation support level for a defensive consumer compounder with 17.2% ROE and consistent 11.6% revenue growth driven by rural demand recovery and international business scale-up. RSI at 41 and price near the \u20b9351 52-week low support zone indicate a potential mean-reversion trade into the next quarterly results where rural volume data will be a key catalyst. Low beta of 0.40 makes this suitable for defensive accumulation in volatile market conditions.",
+    "risk": "FMCG margin pressure from elevated input costs (palm oil, packaging) and slower-than-expected rural recovery could delay earnings rerating. The sell zone is tight at 10-12% above buy zone, limiting absolute return if macro headwinds persist.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "HCLTECH.NS",
+    "company": "HCL Technologies Ltd.",
+    "sector": "Technology",
+    "trend": "Weak recovery from deep 52-week correction; near-zero beta signals decoupling from broader market moves",
+    "buy_zone": [
+      1342.68,
+      1409.67
+    ],
+    "sell_zone": [
+      1550.33,
+      1627.85
+    ],
+    "stop_loss": 1315.83,
+    "risk_reward": 3.53,
+    "signal": "WATCH",
+    "confluence": "2/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "accumulate",
+    "thesis": "HCL Technologies offers the best risk-adjusted IT large-cap entry in this list at 17.4x forward P/E with 24.6% ROE \u2014 trading 22% below its 52-week high of \u20b91,713 as USD revenue growth moderation is now fully discounted. Its differentiated Products & Platforms business (HCLSoftware) provides a recurring revenue buffer that peers TCS and Infosys lack, supporting margin resilience even in a 2.2% revenue growth environment. Any positive commentary on deal wins or USD revenue guidance upgrade in the next quarterly result could serve as the re-rating catalyst.",
+    "risk": "Revenue growth at 2.2% YoY is anaemic and further USD weakness or client budget freezes in BFSI/retail verticals could extend the earnings growth trough into FY26. Volume ratio of 0.44 confirms institutional hesitancy \u2014 wait for a volume breakout above the buy zone before committing full allocation.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "INDIANB.NS",
+    "company": "Indian Bank",
+    "sector": "Financial Services",
+    "trend": "Weak consolidation below 52-week high with very low volume and muted momentum signals",
+    "buy_zone": [
+      866.05,
+      892.33
+    ],
+    "sell_zone": [
+      939.1,
+      944.57
+    ],
+    "stop_loss": 848.73,
+    "risk_reward": 2.06,
+    "signal": "WATCH",
+    "confluence": "2/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "accumulate",
+    "thesis": "Indian Bank is the most fundamentally sound PSU mid-bank in this watchlist with 36.4% net margin, 16.1% ROE, and 14.4% revenue growth \u2014 yet trades at just 7.6x forward P/E, a discount to its intrinsic quality. The stock is consolidating 9% below its 52-week high of \u20b9980, suggesting institutional distribution has stabilised and a fresh accumulation phase may be forming ahead of the next credit growth cycle. Low beta of 0.22 makes it a capital-efficient hold with limited drawdown risk in a market correction.",
+    "risk": "Risk-reward of 2.06 is the lowest in this cohort, with the sell zone only ~6% above the top of the buy zone \u2014 position sizing must be disciplined to justify the trade. Volume ratio at 0.30 is the weakest in the list, indicating very low near-term trading interest that could delay price discovery.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "INFY.NS",
+    "company": "Infosys Ltd.",
+    "sector": "Technology",
+    "trend": "Oversold IT large-cap testing key support zone; RSI near 38 signals near-term capitulation potential",
+    "buy_zone": [
+      1061.49,
+      1103.82
+    ],
+    "sell_zone": [
+      1209.27,
+      1269.73
+    ],
+    "stop_loss": 1040.26,
+    "risk_reward": 3.7,
+    "signal": "WATCH",
+    "confluence": "2/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "accumulate",
+    "thesis": "Infosys at 13.6x forward P/E with 30% ROE and 16.2% net margin represents a historically rare valuation entry point for India's bellwether IT exporter \u2014 the stock is 36% below its 52-week high of \u20b91,653 with RSI at 38.6 indicating near-oversold conditions. Any positive inflection in AI-led deal closures, USD revenue guidance upgrade, or INR depreciation tailwind could trigger a sharp 15-20% re-rating toward the sell zone. Near-zero beta (0.02) confirms the stock is trading on its own fundamentals rather than index flows, reducing correlation risk in portfolio construction.",
+    "risk": "Revenue growth at 1.4% YoY is at a cycle trough and any further guidance cut or large client ramp-down (financial services vertical exposure) could push the stock below the \u20b91,040 stop-loss. The weak volume ratio of 0.56 and absence of MACD or volume confirmation signals mean this is purely a value/mean-reversion setup \u2014 not a momentum trade.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "LICI.NS",
+    "company": "Life Insurance Corporation of India",
+    "sector": "Financial Services",
+    "trend": "Weak consolidation near 52W midpoint with EMA crossover signalling early base formation",
+    "buy_zone": [
+      400.8,
+      403.64
+    ],
+    "sell_zone": [
+      415.29,
+      417.08
+    ],
+    "stop_loss": 392.78,
+    "risk_reward": 1.48,
+    "signal": "WATCH",
+    "confluence": "2/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "swing",
+    "thesis": "LIC trades at a compelling fwd P/E of 6.8x with a stellar 40.6% ROE, suggesting deep value relative to private-sector peers. Revenue growth of 9.8% YoY is steady and policy revival tailwinds from India's under-penetrated insurance market support medium-term re-rating. Volume ratio at 0.14 is weak \u2014 await volume confirmation before committing capital.",
+    "risk": "Low volume ratio and weak trend strength suggest institutional interest is absent; risk of further drift toward 52W low support at \u20b9352. Thin net margin of 6.6% leaves earnings sensitive to adverse claims experience or bond yield movements.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "LODHA.NS",
+    "company": "Lodha Developers Ltd.",
+    "sector": "Real Estate",
+    "trend": "Pulling back from 52W highs in a weak-trend consolidation with EMA crossover support emerging",
+    "buy_zone": [
+      1170.98,
+      1190.05
+    ],
+    "sell_zone": [
+      1275.25,
+      1297.73
+    ],
+    "stop_loss": 1147.56,
+    "risk_reward": 3.22,
+    "signal": "WATCH",
+    "confluence": "2/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "swing",
+    "thesis": "Lodha's 17.6% revenue growth and 23% net margin are exceptional for the sector, underpinned by strong Mumbai luxury and affordable housing pre-sales momentum. The stock has corrected ~12% from 52W highs, offering a favourable 3.22 R/R entry into a structurally growing balance sheet. A pick-up in volume above 1.0x average would confirm institutional accumulation and validate the base.",
+    "risk": "Real estate is sensitive to RBI rate trajectory; any delay in rate cuts could compress affordability and slow pre-sales velocity. The fwd P/E of 23.3x is elevated for the sector and leaves limited margin of safety if delivery timelines slip.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "TVSMOTOR.NS",
+    "company": "TVS Motor Company Ltd.",
+    "sector": "Consumer Cyclical",
+    "trend": "Consolidating below 52W highs with near-zero beta indicating sector-independent price action",
+    "buy_zone": [
+      4192.64,
+      4267.85
+    ],
+    "sell_zone": [
+      4463.93,
+      4547.2
+    ],
+    "stop_loss": 4108.79,
+    "risk_reward": 2.27,
+    "signal": "WATCH",
+    "confluence": "2/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "swing",
+    "thesis": "TVS Motor's 39.4% revenue growth is best-in-class among two-wheeler OEMs, driven by EV ramp-up and strong export recovery to Africa and LATAM markets. ROE of 37.2% reflects superior capital efficiency despite heavy EV investment, and the stock is trading ~9% below its 52W high with technical support building. Near-zero beta makes it a relatively market-neutral accumulation candidate during broader index volatility.",
+    "risk": "Fwd P/E of 33.9x prices in significant growth execution; any volume deceleration or EV subsidy policy change could trigger sharp de-rating. Low volume ratio of 0.28 and RSI at 42 warn that the base is not yet confirmed.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "TCS.NS",
+    "company": "Tata Consultancy Services Ltd.",
+    "sector": "Technology",
+    "trend": "Weak recovery attempt from multi-month lows with EMA crossover signalling potential trend inflection",
+    "buy_zone": [
+      2440.66,
+      2489.98
+    ],
+    "sell_zone": [
+      2666.7,
+      2673.29
+    ],
+    "stop_loss": 2391.85,
+    "risk_reward": 2.79,
+    "signal": "WATCH",
+    "confluence": "2/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "accumulate",
+    "thesis": "TCS at fwd P/E 15.5x and 45.6% ROE represents a rare value entry for India's highest-quality IT franchise, currently trading 25% below its 52W high. Revenue growth of 11.2% signals early recovery in discretionary IT spend from BFSI and retail clients, and Q1 results season could act as a catalyst for re-rating. Near-zero beta (0.07) and strong free cash flow generation make this an ideal accumulate-on-dips candidate for patient capital.",
+    "risk": "Global BFSI budget freezes and USD/INR appreciation headwinds could dampen deal ramp expectations and compress margins. Weak volume ratio at 0.58 and RSI of 44 suggest the downtrend has not conclusively reversed.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "TECHM.NS",
+    "company": "Tech Mahindra Ltd.",
+    "sector": "Technology",
+    "trend": "Approaching 52W high resistance with EMA crossover in a basing structure after deep correction",
+    "buy_zone": [
+      890.12,
+      906.21
+    ],
+    "sell_zone": [
+      963.87,
+      980.22
+    ],
+    "stop_loss": 872.32,
+    "risk_reward": 2.86,
+    "signal": "WATCH",
+    "confluence": "2/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "swing",
+    "thesis": "Tech Mahindra is in the early innings of its CEO-led transformation with 15.6% revenue growth and margin recovery underway, making it a high-beta recovery play within IT. The stock is trading close to its 52W high at \u20b9978.9, and a breakout on results could trigger fresh institutional buying given the volume ratio of 0.80 \u2014 the healthiest in the IT cohort here. Risk/reward of 2.86 at buy zone offers an attractive asymmetric trade into Q1FY26 results.",
+    "risk": "Tech Mahindra's 19.5x fwd P/E leaves little room for error if margin recovery stalls or telecom vertical deal wins disappoint. RSI at 42 and weak trend strength indicate the rally lacks broad momentum confirmation.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "UNOMINDA.NS",
+    "company": "UNO Minda Ltd.",
+    "sector": "Consumer Cyclical",
+    "trend": "Consolidating just below 52W highs with volume at par and EMA crossover in nascent base",
+    "buy_zone": [
+      1319.83,
+      1354.5
+    ],
+    "sell_zone": [
+      1444.35,
+      1448.13
+    ],
+    "stop_loss": 1293.43,
+    "risk_reward": 2.49,
+    "signal": "WATCH",
+    "confluence": "2/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "swing",
+    "thesis": "UNO Minda's 38.3% revenue growth reflects strong content-per-vehicle expansion into EVs (alloy wheels, sensors, lighting), positioning it as a high-quality auto ancillary compounder. Volume ratio of 1.04 is the standout signal in this list \u2014 real money is participating at current levels, lending credibility to the EMA crossover. The buy zone at \u20b91,319\u20131,354 offers entry ~11% below the 52W high with a defined stop.",
+    "risk": "Fwd P/E of 41x is demanding and assumes flawless execution on EV component ramp; any OEM production cut or market share loss could compress multiples sharply. Net margin at 5.8% is thin and exposed to commodity input cost spikes, particularly aluminium.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "WIPRO.NS",
+    "company": "Wipro Ltd.",
+    "sector": "Technology",
+    "trend": "Oversold bounce candidate near 52W midpoint with RSI at 37 signalling potential mean reversion",
+    "buy_zone": [
+      181.74,
+      187.6
+    ],
+    "sell_zone": [
+      199.15,
+      209.11
+    ],
+    "stop_loss": 178.11,
+    "risk_reward": 2.97,
+    "signal": "WATCH",
+    "confluence": "2/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "swing",
+    "thesis": "Wipro at fwd P/E 13.2x is the cheapest large-cap IT name on this list and trades at a significant discount to TCS and Infosys, creating valuation catch-up potential as new CEO Srinivas Pallia's restructuring gains traction. RSI at 37 is the most oversold reading in this cohort, increasing the probability of a technical bounce toward the \u20b9199\u2013209 sell zone. Net margin of 13.6% and low beta (0.26) provide defensive characteristics during broader market uncertainty.",
+    "risk": "Wipro's revenue growth of 9.1% lags peers and its BFSI and energy vertical exposure remains soft; sustained underperformance versus TCS/Infosys could keep institutional buyers sidelined. Volume ratio at 0.53 is below average, confirming lack of conviction buying at current levels.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "ANGELONE.NS",
+    "company": "Angel One Ltd.",
+    "sector": "Financial Services",
+    "trend": "Neutral RSI with weak trend and low confluence \u2014 price near 52W midpoint lacking directional bias",
+    "buy_zone": [
+      371.11,
+      377.04
+    ],
+    "sell_zone": [
+      402.72,
+      406.92
+    ],
+    "stop_loss": 363.69,
+    "risk_reward": 2.96,
+    "signal": "AVOID",
+    "confluence": "1/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "swing",
+    "thesis": "Angel One's 22.4% net margin and 15.4% revenue growth reflect its strong retail broking franchise, but the SEBI F&O volume restriction narrative continues to weigh on sentiment and near-term earnings visibility. The stock has more than doubled from its 52W low of \u20b9205 yet remains ~10% below its 52W high, suggesting the recovery is maturing. With confluence score of only 1/4 and an 'avoid' signal, the risk/reward does not justify active position-building despite optically decent fundamentals.",
+    "risk": "Regulatory risk is the primary overhang \u2014 further SEBI restrictions on derivatives trading could structurally reduce Angel One's core revenue pool, compressing both earnings and valuation multiples. Volume ratio of 0.40 and the lowest confluence in this cohort argue for staying on the sidelines until a clearer technical setup emerges.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "FSL.NS",
+    "company": "Firstsource Solutions Ltd.",
+    "sector": "Technology",
+    "trend": "Moderate continuation trend with EMA crossover and MACD histogram flip signalling nascent bullish momentum",
+    "buy_zone": [
+      275.32,
+      284.15
+    ],
+    "sell_zone": [
+      300.86,
+      308.87
+    ],
+    "stop_loss": 269.81,
+    "risk_reward": 2.53,
+    "signal": "AVOID",
+    "confluence": "1/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "watchlist",
+    "thesis": "Firstsource is delivering 22.2% revenue growth driven by BPM demand from US healthcare and mortgage verticals, with ROE of 15.66% reflecting improving capital efficiency. EMA crossover and MACD flip suggest a potential base formation near the mid-range between its 52-week low of 202 and high of 348. However, volume ratio of 0.42 indicates institutional participation is absent, undermining conviction in the move.",
+    "risk": "Low confluence score of 1/4 and anaemic volume ratio of 0.42 suggest the technical setup lacks confirmation; a break below 269.81 exposes the stock to a retest of the 250 zone. USD/INR volatility and BFS client budget cuts in the US remain key fundamental headwinds.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "GAIL.NS",
+    "company": "GAIL (India) Ltd.",
+    "sector": "Utilities",
+    "trend": "Weak trend with no directional shift; lone EMA crossover insufficient to confirm bullish reversal near 52-week high resistance",
+    "buy_zone": [
+      175.22,
+      180.03
+    ],
+    "sell_zone": [
+      193.79,
+      194.35
+    ],
+    "stop_loss": 171.72,
+    "risk_reward": 2.79,
+    "signal": "AVOID",
+    "confluence": "1/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "watchlist",
+    "thesis": "GAIL's 32.6% revenue growth reflects strong LNG throughput and petrochemical segment recovery, while a forward PE of ~10x offers significant valuation comfort relative to the broader utilities space. The stock is trading near its 52-week high of 197.56, compressing the upside in the sell zone to a narrow 7-8% band. Weak trend strength and near-zero volume ratio of 0.28 indicate the market is not yet pricing in a fresh leg higher.",
+    "risk": "The sell zone at 193\u2013194 is extremely close to the 52-week high of 197.56, capping near-term upside and increasing the probability of profit-booking-driven rejection. Domestic gas pricing policy changes and LNG import cost fluctuations pose material earnings risk.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "GRANULES.NS",
+    "company": "Granules India Ltd.",
+    "sector": "Healthcare",
+    "trend": "Moderate continuation trend supported by EMA crossover and MACD histogram flip, recovering from deep 52-week lows",
+    "buy_zone": [
+      809.97,
+      821.05
+    ],
+    "sell_zone": [
+      862.12,
+      874.76
+    ],
+    "stop_loss": 793.77,
+    "risk_reward": 2.43,
+    "signal": "AVOID",
+    "confluence": "1/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "watchlist",
+    "thesis": "Granules India's 20.3% revenue growth and 12.1% net margins reflect solid traction in its paracetamol and oncology API segments, with the stock having recovered ~54% from its 52-week low of 530.69. Dual technical triggers (EMA crossover + MACD flip) point to continuation potential toward the 862\u2013875 sell zone. However, volume ratio of 0.28 and RSI near 51 suggest the rally lacks the breadth required for high-conviction entry at current levels.",
+    "risk": "USFDA inspection risk at Granules' Gagillapur facility remains an overhang that could trigger sharp de-rating if observations are issued. Low volume participation at 0.28x average raises the risk of a false breakout and swift reversal below the 793 stop-loss.",
+    "circuit_flag": false
+  },
+  {
+    "ticker": "HINDUNILVR.NS",
+    "company": "Hindustan Unilever Ltd.",
+    "sector": "Consumer Defensive",
+    "trend": "Weak trend with no directional shift; lone EMA crossover in a range-bound structure well below the 52-week high",
+    "buy_zone": [
+      2111.02,
+      2132.5
+    ],
+    "sell_zone": [
+      2227.68,
+      2251.42
+    ],
+    "stop_loss": 2068.8,
+    "risk_reward": 2.22,
+    "signal": "AVOID",
+    "confluence": "1/4",
+    "horizon": "swing_4_6_weeks",
+    "account_tag": "watchlist",
+    "thesis": "HUL's 22% net margins and 21.56% ROE underline its best-in-class consumer franchise, but forward PE of ~40x leaves little room for error given 12.2% revenue growth in a volume-pressured FMCG environment. The stock is 8% below its 52-week high of 2431 and RSI near 49 reflects indecision rather than a bullish inflection. A single weak EMA crossover without MACD confirmation or volume support (ratio 0.57) does not justify fresh swing exposure at current valuations.",
+    "risk": "Premium valuation at 39.8x forward earnings is highly sensitive to any miss on urban volume recovery or margin guidance in the Q1 FY26 results season; a guidance cut could drive the stock toward the 1,950\u20132,000 range. Competitive intensity from regional FMCG players and input cost inflation in palm oil remain structural margin risks.",
+    "circuit_flag": false
+  }
+]

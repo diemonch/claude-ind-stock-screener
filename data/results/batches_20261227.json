@@ -1,0 +1,367 @@
+[
+  {
+    "sector": "Auto",
+    "week_context": "normal",
+    "market_condition": "sideways",
+    "tickers": [
+      {
+        "ticker": "BOSCHLTD.NS",
+        "company": "Bosch Ltd.",
+        "sector": "Consumer Cyclical",
+        "trend_shift": "continuation",
+        "trend_strength": "strong",
+        "confluence_score": 2,
+        "rsi": 55.41,
+        "volume_ratio": 3.32,
+        "circuit_risk": true,
+        "buy_zone": [
+          2495.25,
+          2669.88
+        ],
+        "sell_zone": [
+          2932.81,
+          3136.1
+        ],
+        "stop_loss": 2445.34,
+        "risk_reward": 3.29,
+        "signal": "watch"
+      },
+      {
+        "ticker": "TVSMOTOR.NS",
+        "company": "TVS Motor Company Ltd.",
+        "sector": "Consumer Cyclical",
+        "trend_shift": "none",
+        "trend_strength": "weak",
+        "confluence_score": 2,
+        "rsi": 42.18,
+        "volume_ratio": 0.28,
+        "circuit_risk": false,
+        "buy_zone": [
+          4192.64,
+          4267.85
+        ],
+        "sell_zone": [
+          4463.93,
+          4547.2
+        ],
+        "stop_loss": 4108.79,
+        "risk_reward": 2.27,
+        "signal": "watch"
+      },
+      {
+        "ticker": "UNOMINDA.NS",
+        "company": "UNO Minda Ltd.",
+        "sector": "Consumer Cyclical",
+        "trend_shift": "none",
+        "trend_strength": "weak",
+        "confluence_score": 2,
+        "rsi": 44.03,
+        "volume_ratio": 1.04,
+        "circuit_risk": false,
+        "buy_zone": [
+          1319.83,
+          1354.5
+        ],
+        "sell_zone": [
+          1444.35,
+          1448.13
+        ],
+        "stop_loss": 1293.43,
+        "risk_reward": 2.49,
+        "signal": "watch"
+      }
+    ]
+  },
+  {
+    "sector": "BFSI",
+    "week_context": "normal",
+    "market_condition": "sideways",
+    "tickers": [
+      {
+        "ticker": "MAHABANK.NS",
+        "company": "Bank of Maharashtra",
+        "sector": "Financial Services",
+        "trend_shift": "none",
+        "trend_strength": "weak",
+        "confluence_score": 2,
+        "rsi": 41.37,
+        "volume_ratio": 0.49,
+        "circuit_risk": false,
+        "buy_zone": [
+          84.69,
+          91.97
+        ],
+        "sell_zone": [
+          103.5,
+          108.68
+        ],
+        "stop_loss": 83.0,
+        "risk_reward": 3.33,
+        "signal": "watch"
+      },
+      {
+        "ticker": "CANBK.NS",
+        "company": "Canara Bank",
+        "sector": "Financial Services",
+        "trend_shift": "none",
+        "trend_strength": "weak",
+        "confluence_score": 2,
+        "rsi": 40.64,
+        "volume_ratio": 0.46,
+        "circuit_risk": false,
+        "buy_zone": [
+          121.51,
+          125.01
+        ],
+        "sell_zone": [
+          134.56,
+          134.57
+        ],
+        "stop_loss": 119.08,
+        "risk_reward": 2.7,
+        "signal": "watch"
+      },
+      {
+        "ticker": "CENTRALBK.NS",
+        "company": "Central Bank of India",
+        "sector": "Financial Services",
+        "trend_shift": "none",
+        "trend_strength": "weak",
+        "confluence_score": 2,
+        "rsi": 44.2,
+        "volume_ratio": 0.43,
+        "circuit_risk": false,
+        "buy_zone": [
+          30.96,
+          32.21
+        ],
+        "sell_zone": [
+          34.53,
+          35.14
+        ],
+        "stop_loss": 30.34,
+        "risk_reward": 2.6,
+        "signal": "watch"
+      },
+      {
+        "ticker": "INDIANB.NS",
+        "company": "Indian Bank",
+        "sector": "Financial Services",
+        "trend_shift": "none",
+        "trend_strength": "weak",
+        "confluence_score": 2,
+        "rsi": 40.36,
+        "volume_ratio": 0.3,
+        "circuit_risk": false,
+        "buy_zone": [
+          866.05,
+          892.33
+        ],
+        "sell_zone": [
+          939.1,
+          944.57
+        ],
+        "stop_loss": 848.73,
+        "risk_reward": 2.06,
+        "signal": "watch"
+      },
+      {
+        "ticker": "LICI.NS",
+        "company": "Life Insurance Corporation of India",
+        "sector": "Financial Services",
+        "trend_shift": "none",
+        "trend_strength": "weak",
+        "confluence_score": 2,
+        "rsi": 44.02,
+        "volume_ratio": 0.14,
+        "circuit_risk": false,
+        "buy_zone": [
+          400.8,
+          403.64
+        ],
+        "sell_zone": [
+          415.29,
+          417.08
+        ],
+        "stop_loss": 392.78,
+        "risk_reward": 1.48,
+        "signal": "watch"
+      }
+    ]
+  },
+  {
+    "sector": "FMCG",
+    "week_context": "normal",
+    "market_condition": "sideways",
+    "tickers": [
+      {
+        "ticker": "DABUR.NS",
+        "company": "Dabur India Ltd.",
+        "sector": "Consumer Defensive",
+        "trend_shift": "none",
+        "trend_strength": "weak",
+        "confluence_score": 2,
+        "rsi": 41.02,
+        "volume_ratio": 0.79,
+        "circuit_risk": false,
+        "buy_zone": [
+          378.38,
+          390.45
+        ],
+        "sell_zone": [
+          415.21,
+          435.97
+        ],
+        "stop_loss": 370.81,
+        "risk_reward": 3.03,
+        "signal": "watch"
+      }
+    ]
+  },
+  {
+    "sector": "IT",
+    "week_context": "normal",
+    "market_condition": "sideways",
+    "tickers": [
+      {
+        "ticker": "HCLTECH.NS",
+        "company": "HCL Technologies Ltd.",
+        "sector": "Technology",
+        "trend_shift": "none",
+        "trend_strength": "weak",
+        "confluence_score": 2,
+        "rsi": 42.58,
+        "volume_ratio": 0.44,
+        "circuit_risk": false,
+        "buy_zone": [
+          1342.68,
+          1409.67
+        ],
+        "sell_zone": [
+          1550.33,
+          1627.85
+        ],
+        "stop_loss": 1315.83,
+        "risk_reward": 3.53,
+        "signal": "watch"
+      },
+      {
+        "ticker": "INFY.NS",
+        "company": "Infosys Ltd.",
+        "sector": "Technology",
+        "trend_shift": "none",
+        "trend_strength": "weak",
+        "confluence_score": 2,
+        "rsi": 38.56,
+        "volume_ratio": 0.56,
+        "circuit_risk": false,
+        "buy_zone": [
+          1061.49,
+          1103.82
+        ],
+        "sell_zone": [
+          1209.27,
+          1269.73
+        ],
+        "stop_loss": 1040.26,
+        "risk_reward": 3.7,
+        "signal": "watch"
+      },
+      {
+        "ticker": "TCS.NS",
+        "company": "Tata Consultancy Services Ltd.",
+        "sector": "Technology",
+        "trend_shift": "none",
+        "trend_strength": "weak",
+        "confluence_score": 2,
+        "rsi": 44.2,
+        "volume_ratio": 0.58,
+        "circuit_risk": false,
+        "buy_zone": [
+          2440.66,
+          2489.98
+        ],
+        "sell_zone": [
+          2666.7,
+          2673.29
+        ],
+        "stop_loss": 2391.85,
+        "risk_reward": 2.79,
+        "signal": "watch"
+      },
+      {
+        "ticker": "TECHM.NS",
+        "company": "Tech Mahindra Ltd.",
+        "sector": "Technology",
+        "trend_shift": "none",
+        "trend_strength": "weak",
+        "confluence_score": 2,
+        "rsi": 42.07,
+        "volume_ratio": 0.8,
+        "circuit_risk": false,
+        "buy_zone": [
+          890.12,
+          906.21
+        ],
+        "sell_zone": [
+          963.87,
+          980.22
+        ],
+        "stop_loss": 872.32,
+        "risk_reward": 2.86,
+        "signal": "watch"
+      },
+      {
+        "ticker": "WIPRO.NS",
+        "company": "Wipro Ltd.",
+        "sector": "Technology",
+        "trend_shift": "none",
+        "trend_strength": "weak",
+        "confluence_score": 2,
+        "rsi": 37.2,
+        "volume_ratio": 0.53,
+        "circuit_risk": false,
+        "buy_zone": [
+          181.74,
+          187.6
+        ],
+        "sell_zone": [
+          199.15,
+          209.11
+        ],
+        "stop_loss": 178.11,
+        "risk_reward": 2.97,
+        "signal": "watch"
+      }
+    ]
+  },
+  {
+    "sector": "Realty",
+    "week_context": "normal",
+    "market_condition": "sideways",
+    "tickers": [
+      {
+        "ticker": "LODHA.NS",
+        "company": "Lodha Developers Ltd.",
+        "sector": "Real Estate",
+        "trend_shift": "none",
+        "trend_strength": "weak",
+        "confluence_score": 2,
+        "rsi": 44.82,
+        "volume_ratio": 0.62,
+        "circuit_risk": false,
+        "buy_zone": [
+          1170.98,
+          1190.05
+        ],
+        "sell_zone": [
+          1275.25,
+          1297.73
+        ],
+        "stop_loss": 1147.56,
+        "risk_reward": 3.22,
+        "signal": "watch"
+      }
+    ]
+  }
+]
